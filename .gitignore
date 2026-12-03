@@ -1,0 +1,5 @@
+/build/
+/data/*.csv
+/data/.download.*/
+*.dSYM/
+.DS_Store

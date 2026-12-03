@@ -1,0 +1,5 @@
+#,Name,Total,HP,Attack,Defense,Sp. Atk,Sp. Def,Speed,Generation,Legendary
+1,"Fixture, First",1,20,20,20,20,20,20,1,False
+2,Fixture Second,3,20,20,20,20,20,20,1,True
+3,Fixture Third,11,20,20,20,20,20,20,1,True
+4,Fixture Fourth,21,20,20,20,20,20,20,1,False
