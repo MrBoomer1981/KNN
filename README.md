@@ -32,7 +32,7 @@ All five values of `k`, train/test sizes, and measured CPU times are recorded in
 - `predictKnn` walks a singly linked list and keeps the `k` closest records in a sorted buffer. It predicts by majority vote and breaks a vote tie using the closest neighbor among the tied classes.
 - The loader owns each record. Training and test lists borrow pointers, and preprocessing stores transformed features alongside the original values.
 - Each split fits its medians and z-score statistics on the training rows, then applies the same transform to both splits. Speed Dating uses median imputation. Its features exclude both participants' decisions, and Student Performance excludes prior period grades.
-- Tests cover list operations, predictions and ties, stratified split reproducibility, metrics, and CSV preprocessing. [The GitHub Actions workflow](.github/workflows/ci.yml) runs the tests and sanitizers on Ubuntu and macOS.
+- Tests cover list operations, predictions and ties, stratified split reproducibility, metrics, and CSV preprocessing.
 
 ## Datasets
 
